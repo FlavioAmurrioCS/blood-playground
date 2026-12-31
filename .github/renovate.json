@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>FlavioAmurrioCS/renovate-config"],
+  "enabledManagers": ["copier", "github-actions", "mise", "pre-commit"],
+  "gitIgnoredAuthors": ["41898282+github-actions[bot]@users.noreply.github.com"],
+  "packageRules": [
+    {
+      "description": "Review each Blood update, since any pre-1.0 release can break code",
+      "matchPackageNames": ["anomalyco/blood"],
+      "automerge": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+# Blood: the store and build outputs
+.blood/
+/bin/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.o
+*.obj
+# vale: synced styles are ignored; the project vocabulary is tracked
+styles/*
+!styles/config/
+styles/config/*
+!styles/config/vocabularies/
